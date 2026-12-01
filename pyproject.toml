@@ -19,3 +19,6 @@ dev = [
     "ruff>=0.17.6",
     "ty>=0.0.113",
 ]
+
+[tool.ruff.lint]
+extend-select = ["B", "I"]
