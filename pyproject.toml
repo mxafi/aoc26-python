@@ -1,16 +1,13 @@
 [project]
 name = "aoc26"
 version = "0.1.0"
-description = "Add your description here"
+description = "Advent of Code 2026"
 readme = "README.md"
 authors = [
-    { name = "mxafi", email = "markus.laaksonen@duodecim.fi" }
+    { name = "mxafi", email = "markus@mxa.fi" }
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.14"
 dependencies = []
-
-[project.scripts]
-aoc26 = "aoc26:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
