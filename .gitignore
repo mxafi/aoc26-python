@@ -1,0 +1,21 @@
+# AoC asks that inputs not be shared
+inputs/
+*.txt
+!requirements*.txt
+
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+.env
+
